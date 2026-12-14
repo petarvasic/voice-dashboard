@@ -16,8 +16,7 @@ Profesionalni dashboard za praćenje kampanja klijenata - povezan sa Airtable ba
 3. Klikni "New Project"
 4. Izaberi tvoj `voice-dashboard` repository
 5. **VAŽNO** - Dodaj Environment Variables:
-   - `AIRTABLE_API_KEY` = `patuJDlX0PgddVUy5.510fe4808464d6a058f3def6922b7a91364e09d63d92b04ba999ef25b70fd3c7`
-   - `AIRTABLE_BASE_ID` = `appeyjr0cdZYJ7Ta5`
+   - `AIRTABLE_API_KEY` = `patuJDYOUR_AIRTABLE_PERSONAL_ACCESS_TOKEN`AIRTABLE_BASE_ID` = `appeyjr0cdZYJ7Ta5`
 6. Klikni "Deploy"
 
 ### Korak 3: Custom domen (opciono)
